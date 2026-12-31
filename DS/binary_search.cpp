@@ -35,7 +35,7 @@ int main() {
              << " (Position: " << LOC + 1 << ")" << endl;
     } else {
         LOC = -1;
-        cout << "Item not found in the array" << endl;
+        cout << "Search is unsuccessfull" << endl;
     }
 
     return 0;
